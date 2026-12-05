@@ -339,6 +339,11 @@ h1 {
   border: 1px solid var(--divider);
 }
 
+.hero .price {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
 .price > div { min-width: 0; max-width: 100%; }
 
 .price p { margin: 0.35rem 0 0; color: var(--secondary); }
