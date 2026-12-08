@@ -204,7 +204,8 @@ a { color: var(--accent-text); }
 
 .phone { margin: 0; }
 
-.phone img {
+.phone img,
+.phone video {
   display: block;
   width: 100%;
   height: auto;
@@ -457,14 +458,14 @@ h1 {
 }
 
 .step-shot { margin: 0; }
-.step-shot img, .shot-row img, .phone img {
+.step-shot img, .shot-row img, .phone img, .phone video {
   width: min(260px, 100%);
   height: auto;
   border-radius: 28px;
   border: 1px solid var(--divider);
   box-shadow: var(--shadow);
 }
-.phone img { width: 100%; }
+.phone img, .phone video { width: 100%; }
 /* Light and dark captures share one slot. The hidden twin is display:none
    so it leaves the layout and the accessibility tree. Specificity stays
    above `.step-shot img` so a later display rule cannot show both. */

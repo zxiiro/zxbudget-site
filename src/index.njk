@@ -25,10 +25,21 @@ nav: home
       <p class="quick-start-link"><a href="/guides/quick-start/">Read the quick start</a></p>
     </div>
     <figure class="phone">
-      <img class="shot-light" src="/images/home.jpg" width="900" height="1956" alt="The ZxBudget Home screen, using sample data: spending pace, Ready to Assign, and this month’s checklist.">
+      <video class="shot-light" muted loop playsinline poster="/images/home.jpg" width="886" height="1920" aria-label="A short look at ZxBudget on iPhone, using sample data.">
+        <source src="/images/iphone-promo.mp4" type="video/mp4">
+      </video>
       <img class="shot-dark" src="/images/home-dark.jpg" width="900" height="1956" alt="The ZxBudget Home screen, using sample data: spending pace, Ready to Assign, and this month’s checklist.">
     </figure>
   </div>
+  <script>
+    (function () {
+      var promo = document.querySelector(".phone video");
+      if (!promo) return;
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      promo.autoplay = true;
+      promo.play();
+    })();
+  </script>
 
   <p class="positioning">ZxBudget is a privacy-focused zero-based budgeting app — a native app for iPhone, iPad, and Mac.</p>
 
